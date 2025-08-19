@@ -1,0 +1,23 @@
+{
+  "servers": {
+    "playwright-mcp": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["build/index.js"]
+    },
+    "playwright-login": {
+      "command": "node",
+      "args": ["build/index.js"],
+      "tools": {
+        "login_saucedemo": {
+          "description": "Login to saucedemo.com with credentials",
+          "parameters": {
+            "pageId": "page_2",
+            "username": "standard_user",
+            "password": "secret_sauce"
+          }
+        }
+      }
+    }
+  }
+}
